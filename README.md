@@ -11,7 +11,6 @@ Welcome to my GitHub profile! I'm a **Computer Science Engineering (CSE) student
 * ⚽ Football lover
 * 🎤 I enjoy singing
 * 🍕 Foodie at heart
-* 🎬 Hollywood movie fan
 * 📚 Preparing for Army & working on improving overall skills
 
 ---
@@ -52,9 +51,9 @@ Welcome to my GitHub profile! I'm a **Computer Science Engineering (CSE) student
 
 ## 📫 Connect With Me
 
-* 💌 Email: *[your-email@example.com](mailto:your-email@example.com)*
-* 🔗 LinkedIn: *your-link-here*
-* 🌐 Portfolio: *your-portfolio-link*
+* 💌 Email: shivaniiak05@gmail.com
+* 🔗 LinkedIn: https://www.linkedin.com/in/shivani-devi-879616360 
+* 🌐 Portfolio: https://www.figma.com/make/fIN5ls5X1MafaOPuWxWrC9/Shivani-Devi-Portfolio?node-id=0-1&t=SshpXEzAJVKGoDEK-1
 
 ---
 
